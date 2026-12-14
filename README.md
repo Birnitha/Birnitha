@@ -2,7 +2,7 @@
 
 🎓 BCA Student at PES University  
 💻 Interested in Web & App Development  
-🌱 Currently learning Flutter & Java  
+🌱 Currently learned Flutter, Java, Python, Selenium  
 🚀 Working on PastScape Mobile App  
 
 ## Skills
@@ -10,6 +10,8 @@
 - Flutter
 - HTML/CSS
 - PHP
+- Python
+- Selenium
 - GitHub
 
 ## Projects
